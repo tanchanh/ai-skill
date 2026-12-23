@@ -2,7 +2,7 @@
 name: lap-trinh-html
 description: Hướng dẫn thiết kế, phân tích, xây dựng và xuất bản ứng dụng web Single-page bằng HTML, CSS và JavaScript thuần. Sử dụng khi người dùng yêu cầu lập trình, sửa đổi, mở rộng hoặc rà soát ứng dụng web chạy trong trình duyệt theo kiến trúc Vanilla HTML/CSS/JS.
 metadata:
-  version: "2026.12.22"
+  version: "2026.12.23"
   author: "Dương Tấn Chánh"
 ---
 
@@ -144,11 +144,20 @@ Không để trình duyệt ngắt đôi một từ tùy tiện giữa các ký 
 
 ### 4.7. Tài liệu tham khảo bảng màu giao diện
 
-- Khi xây dựng giao diện phần mềm sử dụng theme nền sáng, đọc tài liệu `references/bang-mau-nen-sang.md` trong thư mục của Skill này.
-- Sử dụng đúng các CSS variables và mã HEX đã được quy định trong tài liệu.
-- Không tự ý thay đổi màu hoặc tự tạo màu hover, focus, disabled nếu người dùng chưa thống nhất.
-- Bảng màu nền tối sẽ được bổ sung thành tài liệu riêng sau khi người dùng chọn xong; không tự suy diễn bảng màu tối từ bảng màu sáng.
-- Khi phát hiện vấn đề tương phản, nêu rõ kết quả kiểm tra và đề xuất phương án; không âm thầm đổi màu người dùng đã chọn.
+Skill này có hai bộ màu độc lập, không được trộn lẫn:
+
+- **Light Theme (nền sáng):** đọc `references/bang-mau-nen-sang.md`.
+- **Dark Theme (nền tối):** đọc `references/bang-mau-nen-toi.md`.
+
+Quy tắc áp dụng:
+
+1. Xác định theme theo yêu cầu của người dùng hoặc theme đã có trong dự án. Nếu chưa xác định được theme và việc lựa chọn ảnh hưởng đến giao diện, hỏi người dùng trước khi triển khai.
+2. Chỉ sử dụng các CSS variables và mã HEX trong đúng tài liệu của theme đang triển khai.
+3. Không lấy màu nút của Light Theme áp dụng cho Dark Theme hoặc ngược lại. Sáu màu nút của mỗi theme là hai bộ màu riêng.
+4. Với cả hai theme, chữ trên sáu màu nút phải sử dụng `--button-text: #FFFFFF` và font chữ nút phải là `bold`.
+5. Không tự ý thay đổi mã HEX, gán lại vai trò màu hoặc tự tạo màu hover, focus, disabled khi người dùng chưa thống nhất.
+6. Khi phát hiện vấn đề tương phản, nêu rõ cặp màu, kết quả kiểm tra và đề xuất phương án; không âm thầm đổi màu đã chọn.
+7. Khi tạo CSS variables, chỉ khai báo các biến thuộc bảng màu của theme đang dùng; không tự bổ sung biến của theme còn lại nếu không có chủ đích hỗ trợ chuyển theme.
 
 ---
 
