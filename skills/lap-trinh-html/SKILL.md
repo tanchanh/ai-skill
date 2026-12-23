@@ -141,6 +141,15 @@ Không để trình duyệt ngắt đôi một từ tùy tiện giữa các ký 
 - Không nhúng thư viện biểu tượng bên ngoài.
 - SVG cần có kích thước và thuộc tính phù hợp; biểu tượng mang ý nghĩa phải có tên truy cập phù hợp cho công nghệ hỗ trợ.
 
+
+### 4.7. Tài liệu tham khảo bảng màu giao diện
+
+- Khi xây dựng giao diện phần mềm sử dụng theme nền sáng, đọc tài liệu `references/bang-mau-nen-sang.md` trong thư mục của Skill này.
+- Sử dụng đúng các CSS variables và mã HEX đã được quy định trong tài liệu.
+- Không tự ý thay đổi màu hoặc tự tạo màu hover, focus, disabled nếu người dùng chưa thống nhất.
+- Bảng màu nền tối sẽ được bổ sung thành tài liệu riêng sau khi người dùng chọn xong; không tự suy diễn bảng màu tối từ bảng màu sáng.
+- Khi phát hiện vấn đề tương phản, nêu rõ kết quả kiểm tra và đề xuất phương án; không âm thầm đổi màu người dùng đã chọn.
+
 ---
 
 ## 5. Quy chuẩn JavaScript và xử lý logic
